@@ -1688,11 +1688,37 @@ def build_dynamic_domestic_anchors() -> dict[str, dict[str, Any]]:
             }
 
     # 5. 合并静态锚点（裸金属数据优先，静态补充缺失型号）
+    # 2026-11-22 修正：国产战略关注卡存在静态裸金属/SMM 锚点（如昇腾 910B 1.2-1.5万/月）
+    # 时，不得被云价折算兜底值覆盖——云价折算仅保留为辅助参考字段；
+    # 云价折算只在没有裸金属锚点时才作为 monthly_wan 兜底。
     for gpu, info in DOMESTIC_GPU_PRICE_ANCHORS.items():
         if gpu not in anchors:
             # 深拷贝静态锚点
             anchors[gpu] = dict(info)
         else:
+            existing = anchors[gpu]
+            static_monthly = info.get("monthly_wan")
+            static_basis = info.get("_price_basis") or ""
+            static_source = info.get("monthly_source") or ""
+            static_is_bare_metal = (
+                static_monthly
+                and "折算" not in static_source
+                and "估算" not in static_source
+                and "市场核价" not in static_source
+                and "折算" not in static_basis
+            )
+            if existing.get("_price_basis") == "云价折算" and static_is_bare_metal:
+                # 云价折算降级为辅助参考，静态裸金属/SMM 锚点升级为主价
+                cloud_wan = existing.get("monthly_wan")
+                cloud_src = existing.get("monthly_source", "")
+                cloud_note = existing.get("note", "")
+                anchors[gpu] = dict(info)
+                anchors[gpu]["cloud_monthly_wan"] = cloud_wan
+                anchors[gpu]["cloud_source"] = cloud_src
+                anchors[gpu]["cloud_note"] = cloud_note
+                if cloud_wan:
+                    anchors[gpu]["price_band_aux"] = cloud_wan
+                continue
             # 用静态锚点补充动态数据缺失的字段（但不覆盖已有价格）
             for k, v in info.items():
                 if k not in anchors[gpu]:

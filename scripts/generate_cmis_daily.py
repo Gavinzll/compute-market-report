@@ -731,6 +731,13 @@ def _load_discovered_gpu_prices() -> tuple[dict[str, dict], dict[str, dict]]:
                     price_basis = "云价折算"
             if monthly is not None:
                 conf = 85 if "SMM" in note or "样本" in note else 75
+                # 2026-11-22 修正：云价折算仅作占位展示，永远不得标 PASS 进主指数。
+                # 若硬编码已有云价折算 REVIEW 占位（国产战略关注卡），优先保留硬编码，
+                # 动态云价折算仅降为 aux 参考字段（避免模力方舟整机等动态云价覆盖既有占位）。
+                if price_basis == "云价折算":
+                    _hard = DOMESTIC_RENTAL_INPUT.get(gpu)
+                    if _hard and "云价折算" in str(_hard.get("price_basis", "")):
+                        continue  # 硬编码已是云价折算占位，跳过动态覆盖
                 entry: dict[str, Any] = {
                     "original": note or f"动态采集 {gpu}",
                     "monthly_wan": monthly,
@@ -739,7 +746,7 @@ def _load_discovered_gpu_prices() -> tuple[dict[str, dict], dict[str, dict]]:
                     "confidence": conf,
                     "consensus": "Medium",
                     "historical": "HIST_INSUFFICIENT",
-                    "status": "PASS",
+                    "status": "REVIEW" if price_basis == "云价折算" else "PASS",
                     "note": note,
                 }
                 # 保留动态采集中的折算参考值
