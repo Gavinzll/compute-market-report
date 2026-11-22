@@ -786,9 +786,6 @@ def _load_discovered_gpu_prices() -> tuple[dict[str, dict], dict[str, dict]]:
     return domestic, overseas
 
 
-_DYNAMIC_DOMESTIC, _DYNAMIC_OVERSEAS = _load_discovered_gpu_prices()
-
-
 def cny_from_usd(v: float | None) -> float | None:
     return None if v is None else round(v * FX_USD_CNY, 2)
 
@@ -1395,6 +1392,10 @@ OVERSEAS_HOURLY_USD = {
     "RTX 4090": (0.69, 80, "Medium", "RunPod 官方 RTX 4090 价格；Vast.ai median 0.39 作辅助。"),
     "L4": (0.39, 85, "Medium", "RunPod 官方 L4 价格。"),
 }
+
+# 动态发现的国内外价格（须在 DOMESTIC_RENTAL_INPUT 定义后调用，否则函数内
+# `DOMESTIC_RENTAL_INPUT.get(gpu)` 抛 NameError，动态数据整体回退硬编码）
+_DYNAMIC_DOMESTIC, _DYNAMIC_OVERSEAS = _load_discovered_gpu_prices()
 
 
 def overseas_monthly_wan(gpu: str) -> float | None:

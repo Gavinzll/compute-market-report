@@ -4902,3 +4902,41 @@ observed_at,category,model,vendor,metric,platform,old_value,new_value,change_pct
 2026-11-22T05:26:30.815866+08:00,token,Doubao-Seed-1.6-Thinking,火山方舟/豆包,output,overseas_3rd,CNY 8.0/百万Token（同系列参考，海外三方折算）,,REMOVED,海外三方同系列参考；同系列参考：官方价折算
 2026-11-22T05:26:30.815866+08:00,token,Doubao-Seed-1.6-Thinking,火山方舟/豆包,input,domestic_3rd,CNY 0.8/百万Token（近似参考）,,REMOVED,境内三方同系列参考；近似参考：官方价折算
 2026-11-22T05:26:30.815866+08:00,token,Doubao-Seed-1.6-Thinking,火山方舟/豆包,output,domestic_3rd,CNY 8.0/百万Token（近似参考）,,REMOVED,境内三方同系列参考；近似参考：官方价折算
+2026-11-23T05:18:42.116363+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,input,overseas_3rd,CNY 4.2/百万Token（同系列参考，海外三方折算）,USD 0.28/百万Token（约 ¥1.87；精确同名）,N/A,API动态补全 / models.dev / minimax-m3 (匹配度0.80)
+2026-11-23T05:18:42.116363+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,output,overseas_3rd,CNY 16.8/百万Token（同系列参考，海外三方折算）,USD 1.1/百万Token（约 ¥7.35；精确同名）,N/A,API动态补全 / models.dev / minimax-m3 (匹配度0.80)
+2026-11-23T05:18:42.116363+08:00,token,Step 3.5 Flash,阶跃星辰,input,overseas_3rd,USD 0.24/百万Token（约 ¥1.6；精确同名）,USD 0.2/百万Token（约 ¥1.34；精确同名）,N/A,API动态补全 / models.dev / step-3.7-flash (匹配度1.00)
+2026-11-23T05:18:42.116363+08:00,token,Step 3.5 Flash,阶跃星辰,output,overseas_3rd,USD 1.37/百万Token（约 ¥9.15；精确同名）,USD 1.15/百万Token（约 ¥7.68；精确同名）,N/A,API动态补全 / models.dev / step-3.7-flash (匹配度1.00)
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,H200,,rental_price,,12.7,15.8,+24.4%,
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,H100 80G,,rental_price,,9.2,9.3,+1.1%,
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,H800,,rental_price,,6.9,8.5,+23.2%,
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,A100 80G,,rental_price,,3.85,3.0,-22.1%,
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,RTX 5090,,rental_price,,1.7,1.5,-11.8%,
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,RTX 4090,,rental_price,,0.8,0.85,+6.2%,
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,昇腾 910C,,rental_price,,6.0,6.2,+3.3%,
+2026-11-23T05:18:42.116363+08:00,gpu_domestic,昇腾 910B,,rental_price,,1.5,1.6,+6.7%,
+2026-11-23T05:20:06.503942+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,input,overseas_3rd,CNY 4.2/百万Token（同系列参考，海外三方折算）,USD 0.28/百万Token（约 ¥1.87；精确同名）,N/A,API动态补全 / models.dev / minimax-m3 (匹配度0.80)
+2026-11-23T05:20:06.503942+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,output,overseas_3rd,CNY 16.8/百万Token（同系列参考，海外三方折算）,USD 1.1/百万Token（约 ¥7.35；精确同名）,N/A,API动态补全 / models.dev / minimax-m3 (匹配度0.80)
+2026-11-23T05:20:06.503942+08:00,token,Step 3.5 Flash,阶跃星辰,input,overseas_3rd,USD 0.24/百万Token（约 ¥1.6；精确同名）,USD 0.2/百万Token（约 ¥1.34；精确同名）,N/A,API动态补全 / models.dev / step-3.7-flash (匹配度1.00)
+2026-11-23T05:20:06.503942+08:00,token,Step 3.5 Flash,阶跃星辰,output,overseas_3rd,USD 1.37/百万Token（约 ¥9.15；精确同名）,USD 1.15/百万Token（约 ¥7.68；精确同名）,N/A,API动态补全 / models.dev / step-3.7-flash (匹配度1.00)
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,H200,,rental_price,,12.7,15.8,+24.4%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,H100 80G,,rental_price,,9.2,9.3,+1.1%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,H800,,rental_price,,6.9,8.5,+23.2%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,A100 80G,,rental_price,,3.85,3.0,-22.1%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,L20,,rental_price,,,4.23,NEW,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,L4,,rental_price,,,3.25,NEW,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,RTX 5090,,rental_price,,1.7,1.5,-11.8%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,RTX 4090,,rental_price,,0.8,0.85,+6.2%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,昇腾 910C,,rental_price,,6.0,6.2,+3.3%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,昇腾 910B,,rental_price,,1.5,1.6,+6.7%,
+2026-11-23T05:20:06.503942+08:00,gpu_domestic,摩尔线程 MTT S5000,,rental_price,,,0.4,NEW,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,GB300,,rental_price,,,51.19,NEW,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,GB200,,rental_price,,,50.96,NEW,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,B300,,rental_price,,28.43,35.81,+26.0%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,B200,,rental_price,,25.73,25.15,-2.3%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,H200,,rental_price,,16.89,17.0,+0.7%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,H100 80G,,rental_price,,11.5,12.35,+7.4%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,A100 80G,,rental_price,,5.73,8.23,+43.6%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,L40S,,rental_price,,3.81,5.43,+42.5%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,L4,,rental_price,,1.5,2.57,+71.3%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,RTX 5090,,rental_price,,3.81,2.89,-24.1%,
+2026-11-23T05:20:06.503942+08:00,gpu_overseas,RTX 4090,,rental_price,,2.66,2.19,-17.7%,
