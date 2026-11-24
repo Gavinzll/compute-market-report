@@ -5061,3 +5061,27 @@ observed_at,category,model,vendor,metric,platform,old_value,new_value,change_pct
 2026-11-24T05:14:48.313462+08:00,gpu_overseas,L40S,,rental_price,,5.43,5.41,-0.4%,
 2026-11-24T05:14:48.313462+08:00,gpu_overseas,RTX 5090,,rental_price,,2.89,2.95,+2.1%,
 2026-11-24T05:14:48.313462+08:00,gpu_overseas,RTX 4090,,rental_price,,2.19,2.38,+8.7%,
+2026-11-25T05:17:17.456607+08:00,token,Claude Fable 5,Anthropic,output,overseas_3rd,USD 50.0/百万Token（约 ¥333.24；精确同名）,USD 50.0/百万Token（约 ¥333.23；精确同名）,N/A,OpenRouter / claude-fable-5
+2026-11-25T05:17:17.456607+08:00,token,Claude Fable 5,Anthropic,output,domestic_3rd,CNY 333.24/百万Token（近似参考）,CNY 333.23/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,token,Claude Opus 4.8,Anthropic,output,overseas_3rd,USD 25.0/百万Token（约 ¥166.62；精确同名）,USD 25.0/百万Token（约 ¥166.61；精确同名）,N/A,OpenRouter / claude-opus-4.8
+2026-11-25T05:17:17.456607+08:00,token,Claude Opus 4.8,Anthropic,output,domestic_3rd,CNY 166.62/百万Token（近似参考）,CNY 166.61/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,token,Gemini 3.1 Pro Preview,Google,output,overseas_3rd,USD 12.0/百万Token（约 ¥79.98；精确同名）,USD 12.0/百万Token（约 ¥79.97；精确同名）,N/A,OpenRouter / gemini-3.1-pro-preview
+2026-11-25T05:17:17.456607+08:00,token,Gemini 3.1 Pro Preview,Google,output,domestic_3rd,CNY 79.98/百万Token（近似参考）,CNY 79.97/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,token,Mistral Medium 3.5,Mistral,output,overseas_3rd,USD 7.5/百万Token（约 ¥49.99；精确同名）,USD 7.5/百万Token（约 ¥49.98；精确同名）,N/A,OpenRouter / mistral-medium-3-5
+2026-11-25T05:17:17.456607+08:00,token,Mistral Medium 3.5,Mistral,output,domestic_3rd,CNY 49.99/百万Token（近似参考）,CNY 49.98/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed 2.1 Pro,火山方舟/豆包,input,overseas_3rd,USD 1.7143/百万Token（约 ¥11.43；精确同名）,USD 0.4638/百万Token（约 ¥3.09；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2.0-pro (匹配度1.00)
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed 2.1 Pro,火山方舟/豆包,output,overseas_3rd,USD 8.5714/百万Token（约 ¥57.13；精确同名）,USD 2.3188/百万Token（约 ¥15.45；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2.0-pro (匹配度1.00)
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed 2.1 Turbo,火山方舟/豆包,input,overseas_3rd,CNY 3.0/百万Token（同系列参考，海外三方折算）,USD 0.4453/百万Token（约 ¥2.97；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2-1-turbo-260628 (匹配度0.75)
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed 2.1 Turbo,火山方舟/豆包,output,overseas_3rd,CNY 15.0/百万Token（同系列参考，海外三方折算）,USD 2.2265/百万Token（约 ¥14.84；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2-1-turbo-260628 (匹配度0.75)
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed 2.0 Pro,火山方舟/豆包,input,overseas_3rd,USD 1.7143/百万Token（约 ¥11.43；精确同名）,USD 0.4638/百万Token（约 ¥3.09；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2.0-pro (匹配度1.00)
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed 2.0 Pro,火山方舟/豆包,output,overseas_3rd,USD 8.5714/百万Token（约 ¥57.13；精确同名）,USD 2.3188/百万Token（约 ¥15.45；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2.0-pro (匹配度1.00)
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed-Evolving,火山方舟/豆包,input,overseas_3rd,USD 0.8906/百万Token（约 ¥5.94；精确同名）,CNY 6.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,token,Doubao-Seed-Evolving,火山方舟/豆包,output,overseas_3rd,USD 4.453/百万Token（约 ¥29.68；精确同名）,CNY 30.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,input,overseas_3rd,USD 0.3/百万Token（约 ¥2.0；精确同名）,CNY 4.2/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架（仅标准层）；同系列参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,output,overseas_3rd,USD 1.2/百万Token（约 ¥8.0；精确同名）,CNY 16.8/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架（仅标准层）；同系列参考：官方价折算
+2026-11-25T05:17:17.456607+08:00,gpu_domestic,H200,,rental_price,,12.7,14.8,+16.5%,
+2026-11-25T05:17:17.456607+08:00,gpu_overseas,GB300,,rental_price,,51.1,51.09,-0.0%,
+2026-11-25T05:17:17.456607+08:00,gpu_overseas,GB200,,rental_price,,50.87,50.86,-0.0%,
+2026-11-25T05:17:17.456607+08:00,gpu_overseas,H200,,rental_price,,16.89,16.81,-0.5%,
+2026-11-25T05:17:17.456607+08:00,gpu_overseas,RTX 5090,,rental_price,,2.95,2.92,-1.0%,
+2026-11-25T05:17:17.456607+08:00,gpu_overseas,RTX 4090,,rental_price,,2.38,2.53,+6.3%,
