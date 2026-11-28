@@ -68,6 +68,9 @@ def main():
             continue
         if not name or gpu_num <= 0 or hour_price <= 0 or idle <= 0:
             continue
+        # 8卡整机口径：仅取 8 卡整机最低挂牌价；卡数 != 8 的机型（7卡/16卡）单卡价不具可比性，排除
+        if gpu_num != 8:
+            continue
         single = round(hour_price / gpu_num, 6)
         for target, keys in TARGETS.items():
             if any(k in name for k in keys):
