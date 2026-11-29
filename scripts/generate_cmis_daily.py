@@ -3189,6 +3189,12 @@ def write_index():
 def main():
     for d in ["reports", "data", "assets", "_shared/js", "_shared/fonts"]:
         (OUT / d).mkdir(parents=True, exist_ok=True)
+    # 2026-11-30 修复：snapshot 写盘前补齐汇率字段。
+    # 原先 fx 赋值发生在 render_html()（写盘之后），导致 snapshot 的 fx_rate/fx_rate_source 恒为 None。
+    _fx, _fx_src, _fx_at = _load_fx_rate()
+    SNAPSHOT["fx_rate"] = round(_fx, 4)
+    SNAPSHOT["fx_rate_source"] = _fx_src
+    SNAPSHOT["fx_rate_fetched_at"] = _fx_at
     (OUT / "data" / f"cmis_snapshot_{DATE}.json").write_text(json.dumps(SNAPSHOT, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "data" / f"audit_{DATE}.json").write_text(json.dumps(AUDIT, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "data" / f"rejected_{DATE}.json").write_text(json.dumps(REJECTED, ensure_ascii=False, indent=2), encoding="utf-8")
