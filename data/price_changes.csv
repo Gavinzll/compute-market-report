@@ -5980,3 +5980,75 @@ observed_at,category,model,vendor,metric,platform,old_value,new_value,change_pct
 2026-11-30T05:19:19.945285+08:00,gpu_overseas,H200,,rental_price,,16.98,17.02,+0.2%,
 2026-11-30T05:19:19.945285+08:00,gpu_overseas,RTX 5090,,rental_price,,3.22,3.41,+5.9%,
 2026-11-30T05:19:19.945285+08:00,gpu_domestic,A800,,rental_price,,3.8,,REMOVED,
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.5,OpenAI,input,overseas_3rd,USD 5.0/百万Token（约 ¥33.27；精确同名）,USD 5.0/百万Token（约 ¥33.26；精确同名）,N/A,OpenRouter / gpt-5.5
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.5,OpenAI,output,overseas_3rd,USD 30.0/百万Token（约 ¥199.63；精确同名）,USD 30.0/百万Token（约 ¥199.57；精确同名）,N/A,OpenRouter / gpt-5.5
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.5,OpenAI,input,domestic_3rd,CNY 33.27/百万Token（近似参考）,CNY 33.26/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.5,OpenAI,output,domestic_3rd,CNY 199.63/百万Token（近似参考）,CNY 199.57/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.4,OpenAI,input,overseas_3rd,USD 2.5/百万Token（约 ¥16.64；精确同名）,USD 2.5/百万Token（约 ¥16.63；精确同名）,N/A,OpenRouter / gpt-5.4
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.4,OpenAI,output,overseas_3rd,USD 15.0/百万Token（约 ¥99.82；精确同名）,USD 15.0/百万Token（约 ¥99.79；精确同名）,N/A,OpenRouter / gpt-5.4
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.4,OpenAI,input,domestic_3rd,CNY 16.64/百万Token（近似参考）,CNY 16.63/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,GPT-5.4,OpenAI,output,domestic_3rd,CNY 99.82/百万Token（近似参考）,CNY 99.79/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,o4 Mini,OpenAI,output,overseas_3rd,USD 4.4/百万Token（约 ¥29.28；精确同名）,USD 4.4/百万Token（约 ¥29.27；精确同名）,N/A,OpenRouter / o4-mini
+2026-12-01T05:25:06.898469+08:00,token,o4 Mini,OpenAI,output,domestic_3rd,CNY 29.28/百万Token（近似参考）,CNY 29.27/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Claude Fable 5,Anthropic,input,overseas_3rd,USD 10.0/百万Token（约 ¥66.54；精确同名）,USD 10.0/百万Token（约 ¥66.53；精确同名）,N/A,OpenRouter / claude-fable-5
+2026-12-01T05:25:06.898469+08:00,token,Claude Fable 5,Anthropic,output,overseas_3rd,USD 50.0/百万Token（约 ¥332.72；精确同名）,USD 50.0/百万Token（约 ¥332.62；精确同名）,N/A,OpenRouter / claude-fable-5
+2026-12-01T05:25:06.898469+08:00,token,Claude Fable 5,Anthropic,input,domestic_3rd,CNY 66.54/百万Token（近似参考）,CNY 66.53/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Claude Fable 5,Anthropic,output,domestic_3rd,CNY 332.72/百万Token（近似参考）,CNY 332.62/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Claude Opus 4.8,Anthropic,input,overseas_3rd,USD 5.0/百万Token（约 ¥33.27；精确同名）,USD 5.0/百万Token（约 ¥33.26；精确同名）,N/A,OpenRouter / claude-opus-4.8
+2026-12-01T05:25:06.898469+08:00,token,Claude Opus 4.8,Anthropic,output,overseas_3rd,USD 25.0/百万Token（约 ¥166.36；精确同名）,USD 25.0/百万Token（约 ¥166.31；精确同名）,N/A,OpenRouter / claude-opus-4.8
+2026-12-01T05:25:06.898469+08:00,token,Claude Opus 4.8,Anthropic,input,domestic_3rd,CNY 33.27/百万Token（近似参考）,CNY 33.26/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Claude Opus 4.8,Anthropic,output,domestic_3rd,CNY 166.36/百万Token（近似参考）,CNY 166.31/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Claude Sonnet 5,Anthropic,input,overseas_3rd,USD 2.0/百万Token（约 ¥13.31；精确同名）,USD 2.0/百万Token（约 ¥13.3；精确同名）,N/A,OpenRouter / claude-sonnet-5
+2026-12-01T05:25:06.898469+08:00,token,Claude Sonnet 5,Anthropic,output,overseas_3rd,USD 10.0/百万Token（约 ¥66.54；精确同名）,USD 10.0/百万Token（约 ¥66.53；精确同名）,N/A,OpenRouter / claude-sonnet-5
+2026-12-01T05:25:06.898469+08:00,token,Claude Sonnet 5,Anthropic,input,domestic_3rd,CNY 13.31/百万Token（近似参考）,CNY 13.3/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Claude Sonnet 5,Anthropic,output,domestic_3rd,CNY 66.54/百万Token（近似参考）,CNY 66.53/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Claude Haiku 4.5,Anthropic,output,overseas_3rd,USD 5.0/百万Token（约 ¥33.27；精确同名）,USD 5.0/百万Token（约 ¥33.26；精确同名）,N/A,OpenRouter / claude-haiku-4.5
+2026-12-01T05:25:06.898469+08:00,token,Claude Haiku 4.5,Anthropic,output,domestic_3rd,CNY 33.27/百万Token（近似参考）,CNY 33.26/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Gemini 3.5 Flash,Google,output,overseas_3rd,USD 9.0/百万Token（约 ¥59.89；精确同名）,USD 9.0/百万Token（约 ¥59.87；精确同名）,N/A,OpenRouter / gemini-3.5-flash
+2026-12-01T05:25:06.898469+08:00,token,Gemini 3.5 Flash,Google,output,domestic_3rd,CNY 59.89/百万Token（近似参考）,CNY 59.87/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Gemini 3.1 Pro Preview,Google,input,overseas_3rd,USD 2.0/百万Token（约 ¥13.31；精确同名）,USD 2.0/百万Token（约 ¥13.3；精确同名）,N/A,OpenRouter / gemini-3.1-pro-preview
+2026-12-01T05:25:06.898469+08:00,token,Gemini 3.1 Pro Preview,Google,output,overseas_3rd,USD 12.0/百万Token（约 ¥79.85；精确同名）,USD 12.0/百万Token（约 ¥79.83；精确同名）,N/A,OpenRouter / gemini-3.1-pro-preview
+2026-12-01T05:25:06.898469+08:00,token,Gemini 3.1 Pro Preview,Google,input,domestic_3rd,CNY 13.31/百万Token（近似参考）,CNY 13.3/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Gemini 3.1 Pro Preview,Google,output,domestic_3rd,CNY 79.85/百万Token（近似参考）,CNY 79.83/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Mistral Medium 3.5,Mistral,output,overseas_3rd,USD 7.5/百万Token（约 ¥49.91；精确同名）,USD 7.5/百万Token（约 ¥49.89；精确同名）,N/A,OpenRouter / mistral-medium-3-5
+2026-12-01T05:25:06.898469+08:00,token,Mistral Medium 3.5,Mistral,input,domestic_3rd,CNY 13.31/百万Token（近似参考）,CNY 13.3/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Mistral Medium 3.5,Mistral,output,domestic_3rd,CNY 49.91/百万Token（近似参考）,CNY 49.89/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Command A+,Cohere,output,overseas_3rd,USD 2.0/百万Token（约 ¥13.31；精确同名）,USD 2.0/百万Token（约 ¥13.3；精确同名）,N/A,API动态补全 / LiteLLM / command-nightly (匹配度0.33)
+2026-12-01T05:25:06.898469+08:00,token,Command A+,Cohere,input,domestic_3rd,CNY 16.64/百万Token（近似参考）,CNY 16.63/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Command A+,Cohere,output,domestic_3rd,CNY 66.54/百万Token（近似参考）,CNY 66.53/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Command R+,Cohere,output,overseas_3rd,USD 2.0/百万Token（约 ¥13.31；精确同名）,USD 2.0/百万Token（约 ¥13.3；精确同名）,N/A,API动态补全 / LiteLLM / command-nightly (匹配度0.33)
+2026-12-01T05:25:06.898469+08:00,token,Command R+,Cohere,input,domestic_3rd,CNY 16.64/百万Token（近似参考）,CNY 16.63/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Command R+,Cohere,output,domestic_3rd,CNY 66.54/百万Token（近似参考）,CNY 66.53/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.5,xAI Grok,input,overseas_3rd,USD 2.0/百万Token（约 ¥13.31；精确同名）,USD 2.0/百万Token（约 ¥13.3；精确同名）,N/A,OpenRouter / grok-4.5
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.5,xAI Grok,output,overseas_3rd,USD 6.0/百万Token（约 ¥39.93；精确同名）,USD 6.0/百万Token（约 ¥39.91；精确同名）,N/A,OpenRouter / grok-4.5
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.5,xAI Grok,input,domestic_3rd,CNY 13.31/百万Token（近似参考）,CNY 13.3/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.5,xAI Grok,output,domestic_3rd,CNY 39.93/百万Token（近似参考）,CNY 39.91/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.3,xAI Grok,output,overseas_3rd,USD 2.5/百万Token（约 ¥16.64；精确同名）,USD 2.5/百万Token（约 ¥16.63；精确同名）,N/A,OpenRouter / grok-4.3
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.3,xAI Grok,output,domestic_3rd,CNY 16.64/百万Token（近似参考）,CNY 16.63/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.20,xAI Grok,output,overseas_3rd,USD 2.5/百万Token（约 ¥16.64；精确同名）,USD 2.5/百万Token（约 ¥16.63；精确同名）,N/A,OpenRouter / grok-4.20
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.20,xAI Grok,input,domestic_3rd,CNY 13.31/百万Token（近似参考）,CNY 13.3/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Grok 4.20,xAI Grok,output,domestic_3rd,CNY 39.93/百万Token（近似参考）,CNY 39.91/百万Token（近似参考）,N/A,；近似参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,DeepSeek-V4-Pro,DeepSeek,output,overseas_3rd,USD 3.48/百万Token（约 ¥23.16；精确同名）,USD 3.48/百万Token（约 ¥23.15；精确同名）,N/A,Together.ai / Fireworks.ai / deepseek-v4-pro
+2026-12-01T05:25:06.898469+08:00,token,Doubao-Seed 2.1 Pro,火山方舟/豆包,input,overseas_3rd,USD 1.7143/百万Token（约 ¥11.41；精确同名）,CNY 6.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Doubao-Seed 2.1 Pro,火山方舟/豆包,output,overseas_3rd,USD 8.5714/百万Token（约 ¥57.04；精确同名）,CNY 30.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Doubao-Seed 2.1 Turbo,火山方舟/豆包,output,overseas_3rd,USD 2.2265/百万Token（约 ¥14.82；精确同名）,USD 2.2265/百万Token（约 ¥14.81；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2-1-turbo-260628 (匹配度0.75)
+2026-12-01T05:25:06.898469+08:00,token,Doubao-Seed 2.0 Pro,火山方舟/豆包,input,overseas_3rd,USD 1.7143/百万Token（约 ¥11.41；精确同名）,CNY 3.2/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Doubao-Seed 2.0 Pro,火山方舟/豆包,output,overseas_3rd,USD 8.5714/百万Token（约 ¥57.04；精确同名）,CNY 16.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-01T05:25:06.898469+08:00,token,Doubao-Seed-Evolving,火山方舟/豆包,input,overseas_3rd,CNY 6.0/百万Token（同系列参考，海外三方折算）,USD 0.8906/百万Token（约 ¥5.92；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-evolving (匹配度1.00)
+2026-12-01T05:25:06.898469+08:00,token,Doubao-Seed-Evolving,火山方舟/豆包,output,overseas_3rd,CNY 30.0/百万Token（同系列参考，海外三方折算）,USD 4.453/百万Token（约 ¥29.62；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-evolving (匹配度1.00)
+2026-12-01T05:25:06.898469+08:00,token,GLM-5.1 Pro,智谱 GLM / Z.ai,input,overseas_3rd,USD 1.4/百万Token（约 ¥9.32；精确同名）,USD 1.4/百万Token（约 ¥9.31；精确同名）,N/A,Together.ai / Fireworks.ai / glm-5.1
+2026-12-01T05:25:06.898469+08:00,token,GLM-5.1 Pro,智谱 GLM / Z.ai,output,overseas_3rd,USD 4.4/百万Token（约 ¥29.28；精确同名）,USD 4.4/百万Token（约 ¥29.27；精确同名）,N/A,Together.ai / Fireworks.ai / glm-5.1
+2026-12-01T05:25:06.898469+08:00,token,Kimi K3,Kimi / Moonshot,output,overseas_3rd,USD 15.0/百万Token（约 ¥99.82；精确同名）,USD 15.0/百万Token（约 ¥99.79；精确同名）,N/A,OpenRouter / moonshotai/kimi-k3
+2026-12-01T05:25:06.898469+08:00,token,MiniMax-M3 标准层 ≤512K,MiniMax,output,overseas_3rd,USD 1.2/百万Token（约 ¥7.99；精确同名）,USD 1.2/百万Token（约 ¥7.98；精确同名）,N/A,OpenRouter / Together.ai / Fireworks.ai / minimax-m3
+2026-12-01T05:25:06.898469+08:00,token,Step-R1-V-Mini,阶跃星辰,input,overseas_3rd,CNY 2.5/百万Token（同系列参考，海外三方折算）,USD 1.0504/百万Token（约 ¥6.99；精确同名）,N/A,API动态补全 / models.dev / step-5 (匹配度0.33)
+2026-12-01T05:25:06.898469+08:00,token,Step-R1-V-Mini,阶跃星辰,output,overseas_3rd,CNY 8.0/百万Token（同系列参考，海外三方折算）,USD 3.0012/百万Token（约 ¥19.97；精确同名）,N/A,API动态补全 / models.dev / step-5 (匹配度0.33)
+2026-12-01T05:25:06.898469+08:00,gpu_domestic,A800,,rental_price,,,3.8,NEW,
+2026-12-01T05:25:06.898469+08:00,gpu_domestic,L40S,,rental_price,,1.5,1.7,+13.3%,
+2026-12-01T05:25:06.898469+08:00,gpu_overseas,GB300,,rental_price,,51.02,51.0,-0.0%,
+2026-12-01T05:25:06.898469+08:00,gpu_overseas,GB200,,rental_price,,50.79,50.77,-0.0%,
+2026-12-01T05:25:06.898469+08:00,gpu_overseas,B300,,rental_price,,35.68,35.67,-0.0%,
+2026-12-01T05:25:06.898469+08:00,gpu_overseas,B200,,rental_price,,25.45,25.06,-1.5%,
+2026-12-01T05:25:06.898469+08:00,gpu_overseas,H200,,rental_price,,17.02,16.82,-1.2%,
+2026-12-01T05:25:06.898469+08:00,gpu_overseas,RTX 5090,,rental_price,,3.41,2.91,-14.7%,
+2026-12-01T05:25:06.898469+08:00,gpu_overseas,RTX 4090,,rental_price,,2.38,2.22,-6.7%,
+2026-12-01T05:25:06.898469+08:00,fx_rate,USD/CNY,,usd_cny,Frankfurter (ECB reference rate),6.6544,,REMOVED,
