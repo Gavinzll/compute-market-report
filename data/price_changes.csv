@@ -7360,3 +7360,18 @@ observed_at,category,model,vendor,metric,platform,old_value,new_value,change_pct
 2026-12-20T05:15:27.150260+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,output,overseas_3rd,USD 2.4/百万Token（约 ¥16.09；精确同名）,USD 1.1/百万Token（约 ¥7.37；精确同名）,N/A,API动态补全 / models.dev / minimax-m3 (匹配度0.80)
 2026-12-20T05:15:27.150260+08:00,token,Step 3.5 Flash,阶跃星辰,input,overseas_3rd,USD 0.09/百万Token（约 ¥0.6；精确同名）,USD 0.1/百万Token（约 ¥0.67；精确同名）,N/A,API动态补全 / models.dev / step-3.5-flash (匹配度1.00)
 2026-12-20T05:15:27.150260+08:00,fx_rate,USD/CNY,,usd_cny,Frankfurter (ECB reference rate),6.7038,,REMOVED,
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed 2.1 Pro,火山方舟/豆包,input,overseas_3rd,USD 1.7143/百万Token（约 ¥11.49；精确同名）,CNY 6.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed 2.1 Pro,火山方舟/豆包,output,overseas_3rd,USD 8.5714/百万Token（约 ¥57.46；精确同名）,CNY 30.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed 2.1 Turbo,火山方舟/豆包,input,overseas_3rd,USD 0.4476/百万Token（约 ¥3.0；精确同名）,USD 0.4453/百万Token（约 ¥2.99；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2-1-turbo-260628 (匹配度0.75)
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed 2.1 Turbo,火山方舟/豆包,output,overseas_3rd,USD 2.2382/百万Token（约 ¥15.0；精确同名）,USD 2.2265/百万Token（约 ¥14.93；精确同名）,N/A,API动态补全 / models.dev / doubao-seed-2-1-turbo-260628 (匹配度0.75)
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed 2.0 Pro,火山方舟/豆包,input,overseas_3rd,USD 1.7143/百万Token（约 ¥11.49；精确同名）,CNY 3.2/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed 2.0 Pro,火山方舟/豆包,output,overseas_3rd,USD 8.5714/百万Token（约 ¥57.46；精确同名）,CNY 16.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed-Evolving,火山方舟/豆包,input,overseas_3rd,USD 0.4476/百万Token（约 ¥3.0；精确同名）,CNY 6.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-21T05:18:01.456111+08:00,token,Doubao-Seed-Evolving,火山方舟/豆包,output,overseas_3rd,USD 2.2382/百万Token（约 ¥15.0；精确同名）,CNY 30.0/百万Token（同系列参考，海外三方折算）,N/A,海外渠道暂未上架；同系列参考：官方价折算
+2026-12-21T05:18:01.456111+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,input,overseas_3rd,USD 0.28/百万Token（约 ¥1.88；精确同名）,USD 0.3137/百万Token（约 ¥2.1；精确同名）,N/A,API动态补全 / models.dev / MiniMax-M3 (匹配度0.80)
+2026-12-21T05:18:01.456111+08:00,token,MiniMax-M3 标准层 >512K,MiniMax,output,overseas_3rd,USD 1.1/百万Token（约 ¥7.37；精确同名）,USD 1.2549/百万Token（约 ¥8.41；精确同名）,N/A,API动态补全 / models.dev / MiniMax-M3 (匹配度0.80)
+2026-12-21T05:18:01.456111+08:00,token,Step 3.5 Flash,阶跃星辰,input,overseas_3rd,USD 0.1/百万Token（约 ¥0.67；精确同名）,USD 0.2/百万Token（约 ¥1.34；精确同名）,N/A,API动态补全 / models.dev / step-3-7-flash (匹配度1.00)
+2026-12-21T05:18:01.456111+08:00,token,Step 3.5 Flash,阶跃星辰,output,overseas_3rd,USD 0.3/百万Token（约 ¥2.01；精确同名）,USD 1.15/百万Token（约 ¥7.71；精确同名）,N/A,API动态补全 / models.dev / step-3-7-flash (匹配度1.00)
+2026-12-21T05:18:01.456111+08:00,gpu_overseas,H200,,rental_price,,17.22,17.14,-0.5%,
+2026-12-21T05:18:01.456111+08:00,gpu_overseas,RTX 5090,,rental_price,,2.93,2.97,+1.4%,
+2026-12-21T05:18:01.456111+08:00,fx_rate,USD/CNY,,usd_cny,Frankfurter (ECB reference rate),6.7038,,REMOVED,
